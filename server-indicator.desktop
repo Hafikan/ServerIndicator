@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Server Indicator
+Comment=Manage server URLs from system tray
+Exec=/usr/bin/python3 /opt/server-indicator/server_indicator.py
+Icon=network-server-symbolic
+Categories=Utility;Network;
+Terminal=false
+X-GNOME-Autostart-enabled=true

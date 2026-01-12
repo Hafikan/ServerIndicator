@@ -1,0 +1,37 @@
+{
+  "categories": {
+    "Production": [
+      {
+        "alias": "Web Server",
+        "url": "192.168.1.100",
+        "port": "22",
+        "user": "admin",
+        "key": "~/.ssh/prod_key",
+        "notes": "Ana web sunucusu, nginx çalışıyor",
+        "category": "Production"
+      },
+      {
+        "alias": "Database",
+        "url": "192.168.1.101",
+        "port": "5432",
+        "user": "postgres",
+        "key": "",
+        "notes": "PostgreSQL master",
+        "category": "Production"
+      }
+    ],
+    "Staging": [
+      {
+        "alias": "Test API",
+        "url": "staging.example.com",
+        "port": "8080",
+        "user": "deploy",
+        "key": "~/.ssh/staging_key",
+        "notes": "Swagger: /api/docs",
+        "category": "Staging"
+      }
+    ],
+    "Development": [],
+    "Uncategorized": []
+  }
+}
